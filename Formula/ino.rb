@@ -1,26 +1,26 @@
 class Ino < Formula
   desc "Ino Loyalty command line and local MCP server"
   homepage "https://github.com/TryinoTeam/ino-cli"
-  version "0.17.1"
+  version "0.18.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.17.1/ino-0.17.1-osx-arm64.tar.gz"
-      sha256 "4a8ec5d2185f822d92cd303743a126673f57f5066354e788d13425f24bbce3c8"
+      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.18.0/ino-0.18.0-osx-arm64.tar.gz"
+      sha256 "4dd203744fff4911186b0c0b80514937012bf2289ef371a27320173cb0ae6cde"
     else
-      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.17.1/ino-0.17.1-osx-x64.tar.gz"
-      sha256 "017017fe097261e1a9b9875a5fc8a72d186d18e06fa79577fda8b9670a726f79"
+      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.18.0/ino-0.18.0-osx-x64.tar.gz"
+      sha256 "7bc732bfc69843deb7fc30d49072aad878648c521762db6e249092f16e0bd832"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.17.1/ino-0.17.1-linux-arm64.tar.gz"
-      sha256 "d404276d4419e7e131e52d2f38074f7863b6b5f30b4919a68ef4efca5881b05d"
+      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.18.0/ino-0.18.0-linux-arm64.tar.gz"
+      sha256 "a83782852cace1c9d097c3376f2da4752981eb9cf220c6cd4868c87e59cc3f49"
     else
-      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.17.1/ino-0.17.1-linux-x64.tar.gz"
-      sha256 "6339bb072e6a415466d48fc3d3d5d535f47daab268c7d8d653f97d18377efbe5"
+      url "https://github.com/TryinoTeam/ino-cli/releases/download/v0.18.0/ino-0.18.0-linux-x64.tar.gz"
+      sha256 "f2beedab1567aa11f1ea72b60206d09a07970d79429a7c9de7a11ab3f740e5db"
     end
   end
 
